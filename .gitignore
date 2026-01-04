@@ -1,0 +1,108 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# Virtual environment
+venv/
+env/
+ENV/
+*.venv/
+
+# pip cache
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Python distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytestdebug.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# =========================
+# spaCy / ML Models
+# =========================
+*.pkl
+*.pt
+*.bin
+*.h5
+*.model
+/models/
+*.joblib
+
+# =========================
+# Streamlit / Frontend
+# =========================
+.streamlit/
+*.db
+*.sqlite3
+*.log
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# OS / System
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Node (if you ever use JS frontend)
+# =========================
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# =========================
+# Misc / Security
+# =========================
+.env
+.env.*
